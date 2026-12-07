@@ -8,10 +8,10 @@ updates:
   - package-ecosystem: 'npm'
     directory: '/'
     schedule:
-      interval: 'monthly'
-      time: '04:00'
+      interval: 'cron'
       timezone: 'Europe/Berlin'
-    open-pull-requests-limit: 7
+      cronjob: '20 3 22 * *'
+    open-pull-requests-limit: 15
     assignees:
       - 'AlCalzone'
     versioning-strategy: 'increase'
