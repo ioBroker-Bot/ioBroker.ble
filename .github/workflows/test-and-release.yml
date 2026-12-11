@@ -65,10 +65,14 @@ jobs:
       startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
 
+    # Publishing uses npm trusted publishing (OIDC) instead of a token
+    permissions:
+      contents: write
+      id-token: write
+
     steps:
       - uses: ioBroker/testing-action-deploy@v1
         with:
           node-version: '24.x' # This should be LTS
           build: 'true'
-          npm-token: ${{ secrets.NPM_TOKEN }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
