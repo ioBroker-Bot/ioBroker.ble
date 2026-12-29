@@ -198,6 +198,9 @@ Keep the sensor close to the scanner while it is being recorded.
 This adapter would not have been possible without the great work of @AlCalzone (https://github.com/alcalzone), who created the previous releases of this adapter.
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 <!--
 	Placeholder for next release:
 	### __WORK IN PROGRESS__
